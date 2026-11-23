@@ -1,0 +1,11 @@
+{
+  "name": "pop-na-real",
+  "owner": { "name": "Pop na Real" },
+  "plugins": [
+    {
+      "name": "pop-na-real-studio",
+      "source": "./",
+      "description": "Estúdio de vídeos animados 100% em código: skill /novo-video do roteiro ao MP4."
+    }
+  ]
+}

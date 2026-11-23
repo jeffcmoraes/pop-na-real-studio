@@ -1,0 +1,13 @@
+{
+  "_doc": "Glossário Oficial: grafia fonética (como o Eleven fala) -> grafia oficial (como aparece na legenda). Chaves em minúsculas, sem acento obrigatório. Frases de várias palavras são aceitas. Cada episódio pode ter seu próprio 'glossario.json' na pasta, que sobrescreve este.",
+  "kakarôto": "Kakarot",
+  "kakaroto": "Kakarot",
+  "fínias gueidj": "Phineas Gage",
+  "finias gueidj": "Phineas Gage",
+  "gôku": "Goku",
+  "vegeta": "Vegeta",
+  "luffy": "Luffy",
+  "pop na real": "Pop na Real",
+  "dois mil e vinte e cinco": "2025",
+  "mil novecentos e quarenta e oito": "1948"
+}

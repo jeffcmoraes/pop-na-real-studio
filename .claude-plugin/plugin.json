@@ -1,0 +1,7 @@
+{
+  "name": "pop-na-real-studio",
+  "version": "1.0.0",
+  "description": "Estúdio de vídeos animados 100% em código (Remotion + Three.js + ElevenLabs Eleven v4): skill /novo-video do roteiro ao MP4.",
+  "author": { "name": "Pop na Real" },
+  "keywords": ["remotion", "video", "elevenlabs", "three.js", "youtube-shorts"]
+}

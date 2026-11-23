@@ -1,0 +1,4 @@
+node_modules/
+out/
+*/video-final.mp4
+.env

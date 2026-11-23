@@ -1,0 +1,942 @@
+{
+ "episode": "06",
+ "title": "E se o Gon nunca tivesse sido amigo do Killua",
+ "duration": 68.206,
+ "words": [
+  {
+   "word": "Dois",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": "garotos",
+   "start": 0.36,
+   "end": 0.84
+  },
+  {
+   "word": "de",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "word": "12",
+   "start": 0.96,
+   "end": 1.3
+  },
+  {
+   "word": "anos,",
+   "start": 1.3,
+   "end": 1.74
+  },
+  {
+   "word": "um",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "word": "cresceu",
+   "start": 2.64,
+   "end": 2.98
+  },
+  {
+   "word": "pescando",
+   "start": 2.98,
+   "end": 3.4
+  },
+  {
+   "word": "numa",
+   "start": 3.4,
+   "end": 3.66
+  },
+  {
+   "word": "ilha,",
+   "start": 3.66,
+   "end": 4.06
+  },
+  {
+   "word": "o",
+   "start": 4.52,
+   "end": 4.74
+  },
+  {
+   "word": "outro",
+   "start": 4.74,
+   "end": 5.06
+  },
+  {
+   "word": "numa",
+   "start": 5.06,
+   "end": 5.52
+  },
+  {
+   "word": "família",
+   "start": 5.52,
+   "end": 5.94
+  },
+  {
+   "word": "de",
+   "start": 5.94,
+   "end": 6.1
+  },
+  {
+   "word": "assassinos.",
+   "start": 6.1,
+   "end": 6.64
+  },
+  {
+   "word": "Agora",
+   "start": 7.2,
+   "end": 7.48
+  },
+  {
+   "word": "imagine",
+   "start": 7.48,
+   "end": 7.96
+  },
+  {
+   "word": "que",
+   "start": 7.96,
+   "end": 8.54
+  },
+  {
+   "word": "eles",
+   "start": 8.54,
+   "end": 8.74
+  },
+  {
+   "word": "nunca",
+   "start": 8.74,
+   "end": 9.08
+  },
+  {
+   "word": "tivessem",
+   "start": 9.08,
+   "end": 9.66
+  },
+  {
+   "word": "se",
+   "start": 9.66,
+   "end": 9.76
+  },
+  {
+   "word": "encontrado.",
+   "start": 9.76,
+   "end": 10.34
+  },
+  {
+   "word": "Gon",
+   "start": 10.78,
+   "end": 11.02
+  },
+  {
+   "word": "Freecss",
+   "start": 11.02,
+   "end": 11.42
+  },
+  {
+   "word": "queria",
+   "start": 11.42,
+   "end": 11.66
+  },
+  {
+   "word": "encontrar",
+   "start": 11.66,
+   "end": 12.02
+  },
+  {
+   "word": "o",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "word": "pai,",
+   "start": 12.22,
+   "end": 12.46
+  },
+  {
+   "word": "um",
+   "start": 12.78,
+   "end": 12.9
+  },
+  {
+   "word": "Hunter,",
+   "start": 12.9,
+   "end": 13.24
+  },
+  {
+   "word": "Killua",
+   "start": 13.88,
+   "end": 14.08
+  },
+  {
+   "word": "Zoldyck",
+   "start": 14.08,
+   "end": 14.56
+  },
+  {
+   "word": "tinha",
+   "start": 14.56,
+   "end": 14.78
+  },
+  {
+   "word": "fugido",
+   "start": 14.78,
+   "end": 15.22
+  },
+  {
+   "word": "de",
+   "start": 15.22,
+   "end": 15.34
+  },
+  {
+   "word": "uma",
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "word": "vida",
+   "start": 15.48,
+   "end": 15.68
+  },
+  {
+   "word": "treinada",
+   "start": 15.68,
+   "end": 16.22
+  },
+  {
+   "word": "para",
+   "start": 16.22,
+   "end": 16.44
+  },
+  {
+   "word": "matar.",
+   "start": 16.44,
+   "end": 16.78
+  },
+  {
+   "word": "Os",
+   "start": 17.34,
+   "end": 17.48
+  },
+  {
+   "word": "dois",
+   "start": 17.48,
+   "end": 17.64
+  },
+  {
+   "word": "se",
+   "start": 17.64,
+   "end": 17.82
+  },
+  {
+   "word": "cruzaram",
+   "start": 17.82,
+   "end": 18.26
+  },
+  {
+   "word": "no",
+   "start": 18.26,
+   "end": 18.42
+  },
+  {
+   "word": "exame",
+   "start": 18.42,
+   "end": 18.68
+  },
+  {
+   "word": "Hunter,",
+   "start": 18.68,
+   "end": 19.12
+  },
+  {
+   "word": "e",
+   "start": 19.58,
+   "end": 19.72
+  },
+  {
+   "word": "o",
+   "start": 19.72,
+   "end": 19.82
+  },
+  {
+   "word": "Gon",
+   "start": 19.82,
+   "end": 20.02
+  },
+  {
+   "word": "fez",
+   "start": 20.02,
+   "end": 20.28
+  },
+  {
+   "word": "o",
+   "start": 20.28,
+   "end": 20.44
+  },
+  {
+   "word": "que",
+   "start": 20.44,
+   "end": 20.48
+  },
+  {
+   "word": "ninguém",
+   "start": 20.48,
+   "end": 20.78
+  },
+  {
+   "word": "tinha",
+   "start": 20.78,
+   "end": 21.12
+  },
+  {
+   "word": "feito.",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "word": "Tratou",
+   "start": 21.98,
+   "end": 22.38
+  },
+  {
+   "word": "o",
+   "start": 22.38,
+   "end": 22.52
+  },
+  {
+   "word": "Killua",
+   "start": 22.52,
+   "end": 22.82
+  },
+  {
+   "word": "como",
+   "start": 22.82,
+   "end": 23.06
+  },
+  {
+   "word": "um",
+   "start": 23.06,
+   "end": 23.2
+  },
+  {
+   "word": "amigo.",
+   "start": 23.2,
+   "end": 23.54
+  },
+  {
+   "word": "Sem",
+   "start": 24.0,
+   "end": 24.24
+  },
+  {
+   "word": "o",
+   "start": 24.24,
+   "end": 24.34
+  },
+  {
+   "word": "Gon,",
+   "start": 24.34,
+   "end": 24.56
+  },
+  {
+   "word": "o",
+   "start": 24.98,
+   "end": 25.08
+  },
+  {
+   "word": "Killua",
+   "start": 25.2,
+   "end": 25.42
+  },
+  {
+   "word": "continuaria",
+   "start": 25.42,
+   "end": 25.9
+  },
+  {
+   "word": "preso",
+   "start": 25.9,
+   "end": 26.38
+  },
+  {
+   "word": "à",
+   "start": 26.38,
+   "end": 26.44
+  },
+  {
+   "word": "família.",
+   "start": 26.44,
+   "end": 26.78
+  },
+  {
+   "word": "O",
+   "start": 26.78,
+   "end": 27.34
+  },
+  {
+   "word": "irmão",
+   "start": 27.34,
+   "end": 27.7
+  },
+  {
+   "word": "Illumi",
+   "start": 28.08,
+   "end": 28.28
+  },
+  {
+   "word": "plantou",
+   "start": 28.28,
+   "end": 28.88
+  },
+  {
+   "word": "uma",
+   "start": 28.88,
+   "end": 29.08
+  },
+  {
+   "word": "agulha",
+   "start": 29.08,
+   "end": 29.5
+  },
+  {
+   "word": "na",
+   "start": 29.5,
+   "end": 29.6
+  },
+  {
+   "word": "cabeça",
+   "start": 29.6,
+   "end": 29.88
+  },
+  {
+   "word": "dele",
+   "start": 29.88,
+   "end": 30.26
+  },
+  {
+   "word": "para",
+   "start": 30.26,
+   "end": 30.7
+  },
+  {
+   "word": "controlá",
+   "start": 30.7,
+   "end": 31.28
+  },
+  {
+   "word": "-lo.",
+   "start": 31.28,
+   "end": 31.42
+  },
+  {
+   "word": "Sem",
+   "start": 31.72,
+   "end": 31.98
+  },
+  {
+   "word": "um",
+   "start": 31.98,
+   "end": 32.14
+  },
+  {
+   "word": "amigo",
+   "start": 32.14,
+   "end": 32.46
+  },
+  {
+   "word": "para",
+   "start": 32.46,
+   "end": 32.66
+  },
+  {
+   "word": "mostrar",
+   "start": 32.66,
+   "end": 33.02
+  },
+  {
+   "word": "que",
+   "start": 33.02,
+   "end": 33.22
+  },
+  {
+   "word": "ele",
+   "start": 33.22,
+   "end": 33.3
+  },
+  {
+   "word": "podia",
+   "start": 33.3,
+   "end": 33.54
+  },
+  {
+   "word": "escolher,",
+   "start": 33.54,
+   "end": 34.06
+  },
+  {
+   "word": "a",
+   "start": 34.48,
+   "end": 34.58
+  },
+  {
+   "word": "agulha",
+   "start": 34.58,
+   "end": 34.96
+  },
+  {
+   "word": "continuaria",
+   "start": 34.96,
+   "end": 35.48
+  },
+  {
+   "word": "lá,",
+   "start": 35.48,
+   "end": 35.8
+  },
+  {
+   "word": "e",
+   "start": 36.08,
+   "end": 36.26
+  },
+  {
+   "word": "o",
+   "start": 36.26,
+   "end": 36.32
+  },
+  {
+   "word": "mundo",
+   "start": 36.32,
+   "end": 36.62
+  },
+  {
+   "word": "ganharia",
+   "start": 36.62,
+   "end": 37.14
+  },
+  {
+   "word": "um",
+   "start": 37.14,
+   "end": 37.24
+  },
+  {
+   "word": "assassino",
+   "start": 37.24,
+   "end": 37.72
+  },
+  {
+   "word": "perfeito.",
+   "start": 37.72,
+   "end": 38.34
+  },
+  {
+   "word": "E",
+   "start": 38.82,
+   "end": 38.98
+  },
+  {
+   "word": "o",
+   "start": 38.98,
+   "end": 39.04
+  },
+  {
+   "word": "Gon?",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "word": "Sem",
+   "start": 39.72,
+   "end": 39.92
+  },
+  {
+   "word": "o",
+   "start": 39.92,
+   "end": 40.02
+  },
+  {
+   "word": "Killua,",
+   "start": 40.12,
+   "end": 40.42
+  },
+  {
+   "word": "ele",
+   "start": 40.66,
+   "end": 40.78
+  },
+  {
+   "word": "enfrentaria",
+   "start": 40.78,
+   "end": 41.28
+  },
+  {
+   "word": "tudo",
+   "start": 41.28,
+   "end": 41.58
+  },
+  {
+   "word": "sozinho,",
+   "start": 41.58,
+   "end": 42.14
+  },
+  {
+   "word": "impulsivo,",
+   "start": 42.46,
+   "end": 43.18
+  },
+  {
+   "word": "teimoso.",
+   "start": 43.62,
+   "end": 44.22
+  },
+  {
+   "word": "Na",
+   "start": 44.5,
+   "end": 44.66
+  },
+  {
+   "word": "guerra",
+   "start": 44.66,
+   "end": 44.96
+  },
+  {
+   "word": "contra",
+   "start": 44.96,
+   "end": 45.24
+  },
+  {
+   "word": "as",
+   "start": 45.24,
+   "end": 45.38
+  },
+  {
+   "word": "Formigas-Quimera,",
+   "start": 45.38,
+   "end": 45.74
+  },
+  {
+   "word": "o",
+   "start": 46.54,
+   "end": 46.58
+  },
+  {
+   "word": "Gon",
+   "start": 46.58,
+   "end": 46.72
+  },
+  {
+   "word": "perdeu",
+   "start": 46.72,
+   "end": 47.22
+  },
+  {
+   "word": "o",
+   "start": 47.22,
+   "end": 47.3
+  },
+  {
+   "word": "controle",
+   "start": 47.3,
+   "end": 47.72
+  },
+  {
+   "word": "e",
+   "start": 47.72,
+   "end": 47.96
+  },
+  {
+   "word": "pagou",
+   "start": 47.96,
+   "end": 48.28
+  },
+  {
+   "word": "com",
+   "start": 48.28,
+   "end": 48.42
+  },
+  {
+   "word": "o",
+   "start": 48.42,
+   "end": 48.58
+  },
+  {
+   "word": "próprio",
+   "start": 48.58,
+   "end": 48.86
+  },
+  {
+   "word": "corpo.",
+   "start": 48.86,
+   "end": 49.28
+  },
+  {
+   "word": "Quem",
+   "start": 49.62,
+   "end": 49.8
+  },
+  {
+   "word": "o",
+   "start": 49.8,
+   "end": 49.92
+  },
+  {
+   "word": "levou",
+   "start": 49.92,
+   "end": 50.18
+  },
+  {
+   "word": "até",
+   "start": 50.18,
+   "end": 50.36
+  },
+  {
+   "word": "a",
+   "start": 50.36,
+   "end": 50.5
+  },
+  {
+   "word": "cura",
+   "start": 50.5,
+   "end": 50.82
+  },
+  {
+   "word": "foi",
+   "start": 50.82,
+   "end": 51.0
+  },
+  {
+   "word": "o",
+   "start": 51.0,
+   "end": 51.1
+  },
+  {
+   "word": "Killua,",
+   "start": 51.22,
+   "end": 51.5
+  },
+  {
+   "word": "e",
+   "start": 51.8,
+   "end": 51.94
+  },
+  {
+   "word": "a",
+   "start": 51.94,
+   "end": 52.0
+  },
+  {
+   "word": "irmã,",
+   "start": 52.0,
+   "end": 52.28
+  },
+  {
+   "word": "Alluka,",
+   "start": 52.56,
+   "end": 52.86
+  },
+  {
+   "word": "cuja",
+   "start": 53.2,
+   "end": 53.4
+  },
+  {
+   "word": "Nanika",
+   "start": 53.4,
+   "end": 53.82
+  },
+  {
+   "word": "o",
+   "start": 53.82,
+   "end": 54.0
+  },
+  {
+   "word": "trouxe",
+   "start": 54.0,
+   "end": 54.22
+  },
+  {
+   "word": "de",
+   "start": 54.22,
+   "end": 54.36
+  },
+  {
+   "word": "volta.",
+   "start": 54.36,
+   "end": 54.64
+  },
+  {
+   "word": "Ou",
+   "start": 54.64,
+   "end": 55.18
+  },
+  {
+   "word": "seja,",
+   "start": 55.18,
+   "end": 55.56
+  },
+  {
+   "word": "sem",
+   "start": 55.98,
+   "end": 56.18
+  },
+  {
+   "word": "essa",
+   "start": 56.18,
+   "end": 56.34
+  },
+  {
+   "word": "amizade,",
+   "start": 56.34,
+   "end": 56.9
+  },
+  {
+   "word": "um",
+   "start": 57.18,
+   "end": 57.38
+  },
+  {
+   "word": "teria",
+   "start": 57.38,
+   "end": 57.58
+  },
+  {
+   "word": "virado",
+   "start": 57.58,
+   "end": 58.0
+  },
+  {
+   "word": "arma,",
+   "start": 58.0,
+   "end": 58.34
+  },
+  {
+   "word": "e",
+   "start": 58.68,
+   "end": 58.84
+  },
+  {
+   "word": "o",
+   "start": 58.84,
+   "end": 58.96
+  },
+  {
+   "word": "outro",
+   "start": 58.96,
+   "end": 59.28
+  },
+  {
+   "word": "ficado",
+   "start": 59.28,
+   "end": 59.78
+  },
+  {
+   "word": "perdido.",
+   "start": 59.78,
+   "end": 60.36
+  },
+  {
+   "word": "Dois",
+   "start": 60.74,
+   "end": 60.94
+  },
+  {
+   "word": "garotos",
+   "start": 60.94,
+   "end": 61.4
+  },
+  {
+   "word": "que",
+   "start": 61.4,
+   "end": 61.5
+  },
+  {
+   "word": "se",
+   "start": 61.5,
+   "end": 61.62
+  },
+  {
+   "word": "salvaram,",
+   "start": 61.62,
+   "end": 62.4
+  },
+  {
+   "word": "sem",
+   "start": 62.42,
+   "end": 62.8
+  },
+  {
+   "word": "querer.",
+   "start": 62.8,
+   "end": 63.08
+  },
+  {
+   "word": "Segue",
+   "start": 63.52,
+   "end": 63.9
+  },
+  {
+   "word": "o",
+   "start": 63.9,
+   "end": 64.02
+  },
+  {
+   "word": "Pop na Real,",
+   "start": 64.02,
+   "end": 64.76
+  },
+  {
+   "word": "e",
+   "start": 65.06,
+   "end": 65.14
+  },
+  {
+   "word": "comenta,",
+   "start": 65.14,
+   "end": 65.52
+  },
+  {
+   "word": "qual",
+   "start": 65.92,
+   "end": 66.04
+  },
+  {
+   "word": "foi",
+   "start": 66.04,
+   "end": 66.32
+  },
+  {
+   "word": "o",
+   "start": 66.32,
+   "end": 66.42
+  },
+  {
+   "word": "amigo",
+   "start": 66.42,
+   "end": 66.72
+  },
+  {
+   "word": "que",
+   "start": 66.72,
+   "end": 66.96
+  },
+  {
+   "word": "mudou",
+   "start": 66.96,
+   "end": 67.36
+  },
+  {
+   "word": "a",
+   "start": 67.36,
+   "end": 67.48
+  },
+  {
+   "word": "sua",
+   "start": 67.48,
+   "end": 67.6
+  },
+  {
+   "word": "vida?",
+   "start": 67.6,
+   "end": 67.88
+  }
+ ]
+}
