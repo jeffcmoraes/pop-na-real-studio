@@ -13,7 +13,7 @@ A skill `/novo-video` conduz tudo, uma etapa por vez: nicho → 10 ideias → ro
 No Claude Code, rode:
 
 ```
-/plugin marketplace add <dono>/<repo>
+/plugin marketplace add jeffcmoraes/pop-na-real-studio
 /plugin install pop-na-real-studio@pop-na-real
 ```
 
